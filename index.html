@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gwesty</title>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="main">
+        <img src="images/main-img.avif" alt="Background-Image">
+        <div class="image-overlay"></div>
+        <div id="nav">
+            <div id="nav-up">
+                <div id="nav-left">
+
+                    <select id="language">
+                        <option class="lang" value="en" selected>
+                            <a href="#">ENG</a>
+                        </option>
+                        <option value="hi">
+                            <a href="#">HIN</a>
+                        </option>
+                        <option value="mr">
+                            <a href="#">MAR</a>
+                        </option>
+                    </select>
+
+                    <select id="currency">
+                        <option class="curr">
+                            <a href="#">USD</a>
+                        </option>
+                        <option>
+                            <a href="#">INR</a>
+                        </option>
+                        <option>
+                            <a href="#">QAR</a>
+                        </option>
+                    </select>
+
+                </div>
+                <div id="nav-right">
+                    <a href="#" class="login">Login</a>
+                    <a href="#" class="register">Register</a>
+                </div>
+            </div>
+
+            <div id="nav-down">
+                <div id="logo">
+                    <span>G</span>westy</h3>
+                </div>
+
+                <div id="menu-icon"><i class="fa-solid fa-bars fa-2x" id="icon"></i></div>
+
+                <div id="objective">
+                    <select class="obj">
+                        <option>Home</option>
+                    </select>
+                    <select class="obj">
+                        <option>Hotels</option>
+                    </select>
+                    <select class="obj">
+                        <option>Pages</option>
+                    </select>
+                    <select class="obj">
+                        <option>Blog</option>
+                    </select>
+                    <select class="obj">
+                        <option>Shortcode</option>
+                    </select>
+                    <select class="obj">
+                        <option>Extra</option>
+                    </select>
+                </div>
+
+                <!-- <i class="fa-solid fa-bars fa-3x" id="icon"></i> -->
+                <button type="button" class="hotel"><i class="fa-solid fa-square-plus fa-1x"></i> Submit Hotel</button>
+            </div>
+
+        </div>
+
+        <div id="center">
+            <div class="info">
+                <h1>Find the Best Hotel</h1>
+                <p>The best hotel deals from all-the top hotel sites.</p>
+            </div>
+
+            <div id="box">
+                <div id="input">
+                    <input type="text" id="location" placeholder="Locaction" class="input">
+
+                    <input type="date" id="Chkin" placeholder="Check In" class="input">
+
+                    <input type="text" id="Chkout" placeholder="Check Out" class="input">
+
+                    <div id="down">
+                        <input type="number" id="room" class="left" placeholder="Room Number">
+
+                        <input type="number" id="adults" class="left" placeholder="Adults Quantity">
+
+                        <input type="text" id="children" class="children" placeholder="Childrens Quantity">
+
+                        <!-- <div id="button"> -->
+                        <button class="search"><a href="#">Search</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer">
+            <div class="blur-background"></div>
+            <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
